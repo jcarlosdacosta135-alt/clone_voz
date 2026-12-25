@@ -1,0 +1,16 @@
+{
+  "binario": "/data/data/com.termux/files/usr/bin/llama-tts",
+  "modelo": "",
+  "mmproj": "",
+  "dispositivo": "cpu",
+  "capas_gpu": 0,
+  "hilos": 4,
+  "idioma": "pt",
+  "top_k": 40,
+  "top_p": 0.95,
+  "temp": 0.7,
+  "semilla": -1,
+  "max_frames": 480,
+  "chars_por_bloque": 160,
+  "pausa_ms": 150
+}
